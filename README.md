@@ -20,7 +20,7 @@ Ce que j'utilise à l'automne 2026 :
 
 - **Développement** : Claude Code, Herdr, Zed, Git/GitHub, uv, Docker
 - **Langages et cadres** : Python, TypeScript, Next.js, PostgreSQL, Prisma
-- **IA et données juridiques** : API Claude, Ollama, MLX, OCRia-1, Whisper, API CanLII
+- **IA et données juridiques** : API Claude, Ollama, MLX, OCRia-1, Cohere Transcribe 2, API CanLII
 - **Poste de travail** : Obsidian, Tailscale, Syncthing
 
 ## Parcours
